@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台湾語・台湾文化アトラス（Tâi-gí &amp; Taiwan Atlas）— 日本人のための台湾語学習・文化・主要都市ガイド</title>
+  <meta
+    name="description"
+    content="日本人が本格的な台湾語（台語・Tâi-gí）を基礎から楽しく学べるWeb学習サイト。7声調＆変調インタラクティブラボ、台湾華語との比較、実用フレーズ＆フラッシュカード、夜市・茶藝・廟宇などの台湾文化、主要9都市マップ、確認クイズ＆辞典を網羅。"
+  />
+  <meta property="og:title" content="台湾語・台湾文化アトラス — 日本人のための台湾語学習・文化・主要都市ガイド" />
+  <meta
+    property="og:description"
+    content="7声調・変調ラボ、実用フレーズ42選、フラッシュカード、台湾文化深掘り、主要9都市インタラクティブ地図、確認クイズ20問＆辞典60語を収録。"
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans:wght@500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="./data.js"></script>
+  <script defer src="./labs.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="台湾語・台湾文化アトラス トップへ">
+        <img class="brand-mark" src="./favicon.svg" width="34" height="34" alt="" />
+        <span class="brand-text">
+          <span class="brand-title">台湾語・台湾文化アトラス</span>
+          <span class="brand-sub">Tâi-gí &amp; Taiwan Atlas</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="メインナビゲーション">
+        <a class="nav-link" href="#curriculum">入門カリキュラム</a>
+        <a class="nav-link" href="#tone-lab">声調・変調ラボ</a>
+        <a class="nav-link" href="#phrases">実用フレーズ</a>
+        <a class="nav-link" href="#culture">台湾の文化</a>
+        <a class="nav-link" href="#cities">主要都市マップ</a>
+        <a class="nav-link" href="#quiz-glossary">クイズ・辞典</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-visitor-chip" id="header-visitor-chip" title="サイト累計来客数">
+          <svg class="vc-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span class="vc-label">来客</span>
+          <span class="vc-value mono" id="header-visitor-count">...</span>
+        </div>
+
+        <button type="button" class="icon-btn" id="open-search-btn" aria-label="サイト内を検索">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="kbd-hint">/</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle-btn" aria-label="カラーテーマを切替">
+          <svg id="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="メニューを開く" aria-expanded="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">TÂI-GÍ LEARNING &amp; CULTURAL ATLAS FOR JAPANESE</p>
+          <h1 class="hero-title">日本人のための<br />台湾語と台湾文化アトラス</h1>
+          <p class="hero-lead">
+            台湾の市場・夜市・暮らしの中で響く本格的な<strong>台湾語（臺語・Tâi-gí）</strong>を、漢字・臺羅ローマ字・カタカナ目安・7声調＆変調の動く音程ラボで体系的に学習。さらに<strong>台湾華語との違い</strong>、夜市・茶藝・廟宇などの<strong>台湾文化</strong>、台北から高雄・花蓮まで<strong>主要9都市</strong>の魅力を1冊の図鑑のように紐解きます。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#curriculum">台湾語カリキュラムを始める</a>
+            <a class="btn btn-secondary" href="#tone-lab">7声調・変調ラボを体験</a>
+            <a class="btn btn-outline" href="#cities">主要都市マップを見る</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="収録コンテンツ概要">
+            <div class="hero-metric">
+              <span class="hero-metric-num">全8章</span>
+              <span class="hero-metric-label">入門〜実践講座</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-num">7声調</span>
+              <span class="hero-metric-label">変調ラボ＆音声波形</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-num">42表現</span>
+              <span class="hero-metric-label">フレーズ＆単語カード</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-num">9都市</span>
+              <span class="hero-metric-label">台湾マップ＆文化解説</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-artwork-frame" style="margin:0">
+            <img
+              src="./assets/hero-taiwan.jpg"
+              width="1200"
+              height="896"
+              alt="夕暮れの赤提灯が灯る台湾の老街、霧に包まれた高山茶畑、遠くに輝く台北101の風景イラスト"
+            />
+          </figure>
+          <div class="hero-greeting-bar" aria-live="polite">
+            <div>
+              <div class="hero-greeting-meta">TODAY'S TÂI-GÍ · 今日の台湾語ひとこと</div>
+              <div class="hero-greeting-main">
+                <span class="hero-greeting-hanzi" id="hero-greet-hanzi">食飽未？</span>
+                <span class="hero-greeting-tailo tailo" id="hero-greet-tailo">Tsia̍h-pá--bē?</span>
+              </div>
+              <div class="hero-greeting-jp" id="hero-greet-jp">ごはん食べた？（台湾流の元気？）</div>
+            </div>
+            <div style="display:flex;gap:6px;flex-shrink:0">
+              <button type="button" class="btn btn-outline btn-sm" id="hero-greet-play" title="声調リズムを聴く">♪ 聴く</button>
+              <button type="button" class="btn btn-ghost-sm" id="hero-greet-next" title="次の表現を見る">次へ →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: 8-Chapter Taiwanese Curriculum -->
+    <section class="section" id="curriculum">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">COMPLETE 8-CHAPTER CURRICULUM</p>
+            <h2 class="section-title">ゼロから体系的に学ぶ・台湾語入門カリキュラム（全8章）</h2>
+            <p class="section-desc">
+              台湾語と台湾華語の違いから、臺羅表記・発音のコツ・7声調と変調・基本文法・数字と値段・驚きの日本語由来語・旅の決まり文句まで、日本人がつまずきやすいポイントを順に解説します。
+            </p>
+          </div>
+          <div class="progress-widget" aria-live="polite">
+            <div class="progress-label" id="progress-text">学習進捗 0 / 8 章</div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="stage-filter-bar" role="group" aria-label="学習ステージで絞り込み"></div>
+
+        <div class="curriculum-layout">
+          <aside class="chapter-list" id="chapter-list" aria-label="章の一覧"></aside>
+          <article class="chapter-reader" id="chapter-reader" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive 7-Tone & Sandhi Lab -->
+    <section class="section section-alt" id="tone-lab">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">INTERACTIVE PHONETICS &amp; TONE SANDHI LAB</p>
+            <h2 class="section-title">耳と目で体感する・台湾語 7声調＆変調ラボ</h2>
+            <p class="section-desc">
+              台湾語ならではの7つの声調カーブと、単語をつなげたときに音程がぐるりと動く「変調（Piàn-tiāu）」を、シンセ音声とリアルタイム波形グラフで体感できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="ラボの切替">
+          <button type="button" class="tab-btn is-active" data-lab-tab="tones" role="tab">7声調ピッチ体感ラボ</button>
+          <button type="button" class="tab-btn" data-lab-tab="sandhi" role="tab">変調（Piàn-tiāu）シミュレーター</button>
+          <button type="button" class="tab-btn" data-lab-tab="compare" role="tab">台湾語 vs 台湾華語 比較ボード</button>
+        </div>
+
+        <!-- Lab Panel 1: 7 Tones -->
+        <div class="lab-panel" data-lab-panel="tones">
+          <div class="lab-grid-2">
+            <div>
+              <div class="tone-canvas-wrap">
+                <canvas class="tone-canvas" id="tone-canvas" aria-label="台湾語7声調の音程カーブグラフ"></canvas>
+              </div>
+              <div class="lab-controls-row">
+                <button type="button" class="btn btn-primary btn-sm" id="tone-play-btn">♪ この声調を再生</button>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+                  <div class="segmented" id="tone-pair-seg" aria-label="例文セット切替">
+                    <button type="button" class="is-active" data-pair="pairA">東 tang 系</button>
+                    <button type="button" data-pair="pairB">詩 si 系</button>
+                  </div>
+                  <div class="segmented" id="tone-voice-seg" aria-label="音域切替">
+                    <button type="button" class="is-active" data-voice="female">女性音域</button>
+                    <button type="button" data-voice="male">男性音域</button>
+                  </div>
+                  <div class="segmented" id="tone-speed-seg" aria-label="再生速度切替">
+                    <button type="button" class="is-active" data-speed="1">標準</button>
+                    <button type="button" data-speed="0.72">ゆっくり</button>
+                  </div>
+                </div>
+              </div>
+              <p style="font-size:0.8rem;color:var(--muted);margin:10px 0 0">
+                ※ 現代主流の台湾語（通行腔）では伝統8声のうち第6声が第2声と合流しているため、実用7声調（1・2・3・4・5・7・8声）で学びます。
+              </p>
+            </div>
+
+            <div>
+              <div class="tone-buttons-grid" id="tone-buttons-grid"></div>
+              <div class="tone-detail-box" id="tone-detail-box" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab Panel 2: Tone Sandhi Wheel & Word Analyzer -->
+        <div class="lab-panel" data-lab-panel="sandhi" hidden>
+          <div class="lab-grid-2">
+            <div>
+              <h3 style="font-family:var(--font-serif);margin:0 0 8px;font-size:1.12rem">変調サイクル図（舒声 5→7→3→2→1→7 ＆ 入声）</h3>
+              <p style="font-size:0.84rem;color:var(--ink-2);margin:0 0 12px">
+                語末以外の音節は矢印の方向へ声調がシフトします。各数字をクリックすると「本調 → 変調後」の2音を連続試聴できます。
+              </p>
+              <div class="sandhi-svg-wrap">
+                <svg class="sandhi-svg" id="sandhi-wheel-svg" viewBox="0 0 380 300" role="img" aria-label="台湾語の声調変調サイクル図">
+                  <defs>
+                    <marker id="arrow-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--vermilion)" />
+                    </marker>
+                    <marker id="arrow-j" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--jade)" />
+                    </marker>
+                  </defs>
+
+                  <!--舒声 Main Cycle Arrows: 1 -> 7 -> 3 -> 2 -> 1, and 5 -> 7 -->
+                  <path d="M 122 68 Q 190 42 252 68" fill="none" stroke="var(--vermilion)" stroke-width="2.2" marker-end="url(#arrow-v)" />
+                  <path d="M 278 104 Q 292 152 268 190" fill="none" stroke="var(--vermilion)" stroke-width="2.2" marker-end="url(#arrow-v)" />
+                  <path d="M 232 214 Q 178 232 128 214" fill="none" stroke="var(--vermilion)" stroke-width="2.2" marker-end="url(#arrow-v)" />
+                  <path d="M 94 186 Q 76 140 96 102" fill="none" stroke="var(--vermilion)" stroke-width="2.2" marker-end="url(#arrow-v)" />
+                  <!-- 5 -> 7 entry -->
+                  <path d="M 322 108 L 296 90" fill="none" stroke="var(--vermilion)" stroke-width="2.2" marker-end="url(#arrow-v)" />
+                  <!-- 5 -> 3 dashed Quanzhou variant -->
+                  <path d="M 326 148 Q 312 192 282 202" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow-j)" />
+
+                  <!-- Tone Nodes -->
+                  <g class="sandhi-node" data-wheel-tone="1">
+                    <circle cx="102" cy="78" r="24" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.8" />
+                    <text x="102" y="75" text-anchor="middle" font-weight="700" font-size="14" fill="var(--ink)">第1声</text>
+                    <text x="102" y="91" text-anchor="middle" font-size="10" fill="var(--muted)">44 高平</text>
+                  </g>
+                  <g class="sandhi-node" data-wheel-tone="7">
+                    <circle cx="272" cy="78" r="24" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.8" />
+                    <text x="272" y="75" text-anchor="middle" font-weight="700" font-size="14" fill="var(--ink)">第7声</text>
+                    <text x="272" y="91" text-anchor="middle" font-size="10" fill="var(--muted)">33 中平</text>
+                  </g>
+                  <g class="sandhi-node" data-wheel-tone="3">
+                    <circle cx="256" cy="208" r="24" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.8" />
+                    <text x="256" y="205" text-anchor="middle" font-weight="700" font-size="14" fill="var(--ink)">第3声</text>
+                    <text x="256" y="221" text-anchor="middle" font-size="10" fill="var(--muted)">21 低降</text>
+                  </g>
+                  <g class="sandhi-node" data-wheel-tone="2">
+                    <circle cx="104" cy="208" r="24" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.8" />
+                    <text x="104" y="205" text-anchor="middle" font-weight="700" font-size="14" fill="var(--ink)">第2声</text>
+                    <text x="104" y="221" text-anchor="middle" font-size="10" fill="var(--muted)">51 高降</text>
+                  </g>
+                  <g class="sandhi-node" data-wheel-tone="5">
+                    <circle cx="336" cy="126" r="23" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.8" />
+                    <text x="336" y="123" text-anchor="middle" font-weight="700" font-size="14" fill="var(--ink)">第5声</text>
+                    <text x="336" y="139" text-anchor="middle" font-size="10" fill="var(--muted)">24 上昇</text>
+                  </g>
+
+                  <!-- Checked tones summary box -->
+                  <rect x="18" y="252" width="344" height="38" rx="9" fill="var(--surface-2)" stroke="var(--border)" />
+                  <text x="190" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="var(--jade)">入声の変調（-p/-t/-k と -h で変化が分岐）</text>
+                  <text x="190" y="283" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">-p/t/k：第4声 ↔ 第8声　｜　-h脱落：第4声 → 第2声 ／ 第8声 → 第3声</text>
+                </svg>
+              </div>
+            </div>
+
+            <div>
+              <h3 style="font-family:var(--font-serif);margin:0 0 8px;font-size:1.12rem">定番フレーズの変調アナライザー（12語）</h3>
+              <div class="sandhi-word-chips" id="sandhi-word-chips"></div>
+              <div class="sandhi-syllable-strip" id="sandhi-syllable-strip"></div>
+              <div class="tone-canvas-wrap" style="margin-bottom:12px">
+                <canvas class="tone-canvas" id="sandhi-canvas" style="height:190px" aria-label="本調と変調後の音程比較グラフ"></canvas>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px">
+                <button type="button" class="btn btn-outline btn-sm" id="sandhi-play-base">♪ 本調（辞書形）で聴く</button>
+                <button type="button" class="btn btn-primary btn-sm" id="sandhi-play-surface">♪ 実際の発音（変調後）で聴く</button>
+              </div>
+              <div class="tone-detail-box" id="sandhi-word-note"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab Panel 3: Taigi vs Mandarin Comparison -->
+        <div class="lab-panel" data-lab-panel="compare" hidden>
+          <p style="margin:0 0 16px;font-size:0.9rem;color:var(--ink-2)">
+            台湾旅行でよく使う16表現を<strong>台湾語（臺語）</strong>と<strong>台湾華語（國語）</strong>で並列比較。♪ボタンで台湾語の声調リズム、🔊ボタンで台湾華語の音声（対応ブラウザ）を確認できます。
+          </p>
+          <div class="compare-grid" id="compare-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 1: Featured HisatorNotebook PR -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <img
+            class="sponsor-logo"
+            src="./assets/hisator-logo.png"
+            width="68"
+            height="68"
+            alt="HisatorNotebook アプリアイコン"
+            decoding="async"
+          />
+          <div class="sponsor-body">
+            <div class="sponsor-pr-row">
+              <span class="sponsor-pr-badge">PR · 広告</span>
+              <span class="sponsor-kicker">マップもノートもPDFも動画も1つに — Windows / Android オールインワン学習アプリ</span>
+            </div>
+            <h3>台湾語の単語帳・声調ノート・旅行プランを「思考マップ」で構造化 — HisatorNotebook</h3>
+            <p>
+              階層マインドマップ・PDF直接ペン書き込み・Markdown・広告なしのYouTube集中動画学習プレイヤーを1画面に統合。ChatGPT / Gemini / Claude 連携や30言語対応・4画面分割で、語学学習と台湾旅行リサーチが劇的にはかどります。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ＆全体図ミニマップ</li>
+              <li>広告なしの動画学習プレイヤー（語学リスニングに最適）</li>
+              <li>PDF直接書き込み・Office＆Markdown編集</li>
+              <li>3大AI連携（ChatGPT・Gemini・Claude）</li>
+              <li>2分割・4画面分割＆Windows / Android対応</li>
+            </ul>
+          </div>
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトへ ↗
+            </a>
+            <span class="sponsor-cta-sub">hisator-notebook.com · 無料プランあり</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Section 3: Practical Phrasebook & Interactive Flashcards -->
+    <section class="section" id="phrases">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">PRACTICAL PHRASEBOOK &amp; FLASHCARDS</p>
+            <h2 class="section-title">現地でそのまま使える・実用台湾語フレーズ集＆単語カード</h2>
+            <p class="section-desc">
+              あいさつ・夜市グルメ注文・買い物・褒め言葉・日本語由来語の5分野42表現を収録。「フラッシュカード特訓」タブで暗記テストもできます。
+            </p>
+          </div>
+          <div class="progress-widget" style="min-width:200px">
+            <div class="progress-label" id="saved-phrases-count" style="margin:0">習得チェック 0 / 42 表現</div>
+          </div>
+        </div>
+
+        <div class="tab-bar" id="phrase-cat-bar" role="tablist" aria-label="フレーズカテゴリ切替"></div>
+        <div id="phrase-content" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Taiwanese Culture Guide -->
+    <section class="section section-alt" id="culture">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">LIVING TAIWANESE CULTURE</p>
+            <h2 class="section-title">言葉の背景にある・台湾の文化と暮らしを知る</h2>
+            <p class="section-desc">
+              夜市や朝食屋の食文化、高山烏龍茶とドリンクスタンド、媽祖信仰と年中行事、人情味あふれる生活マナー、多文化の歴史建築まで6つの柱で深く解説します。
+            </p>
+          </div>
+        </div>
+
+        <!-- Editorial Culture Visual Plates -->
+        <div class="culture-gallery">
+          <figure class="culture-plate" style="margin:0">
+            <img src="./assets/culture-night-market.jpg" width="1280" height="714" decoding="async" alt="赤提灯が揺れる台湾夜市の屋台に並ぶ魯肉飯、小籠包、蔥油餅、タピオカミルクティー" />
+            <figcaption>
+              <strong>夜市と小吃（Iā-tshī &amp; Sió-tsia̍h）</strong>
+              魯肉飯・小籠包・蚵仔煎など、毎晩にぎわう食のワンダーランド。
+            </figcaption>
+          </figure>
+          <figure class="culture-plate" style="margin:0">
+            <img src="./assets/culture-tea.jpg" width="1280" height="714" decoding="async" alt="霧に包まれた阿里山の段々茶畑を望む窓辺の台湾烏龍茶と茶器" />
+            <figcaption>
+              <strong>高山茶藝と手搖飲（Tê-gē）</strong>
+              霧深い名山が育む烏龍茶の奥深い香りと、街角のドリンク文化。
+            </figcaption>
+          </figure>
+          <figure class="culture-plate" style="margin:0">
+            <img src="./assets/culture-temple.jpg" width="1280" height="714" decoding="async" alt="夕陽に照らされた台湾の伝統的な廟宇の中庭、龍の装飾屋根、赤提灯と線香の煙" />
+            <figcaption>
+              <strong>廟宇と信仰（Biō-ú &amp; 歳時記）</strong>
+              媽祖や月下老人が見守り、地域の絆を結ぶ極彩色の祈りの場。
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 6 Cultural Pillars Interactive Reader -->
+        <div class="culture-layout">
+          <nav class="culture-nav" id="culture-nav" aria-label="台湾文化のテーマ選択"></nav>
+          <article class="culture-detail" id="culture-detail" aria-live="polite"></article>
+        </div>
+
+        <!-- Interactive Cultural Experience Tools -->
+        <div class="culture-tools-grid">
+          <div class="culture-tool-card">
+            <h3>台湾ドリンクスタンド（手搖飲）注文シミュレーター</h3>
+            <p>ベースのお茶・甘さ（甜度）・氷（冰塊）・トッピングを選ぶと、現地のお店でそのまま見せられる注文文を生成します。</p>
+            <div class="drink-form-grid">
+              <div class="form-field">
+                <label for="drink-base">ベースのお茶</label>
+                <select id="drink-base"></select>
+              </div>
+              <div class="form-field">
+                <label for="drink-sweet">甘さ（甜度）</label>
+                <select id="drink-sweet"></select>
+              </div>
+              <div class="form-field">
+                <label for="drink-ice">氷の量（冰塊）</label>
+                <select id="drink-ice"></select>
+              </div>
+              <div class="form-field">
+                <label for="drink-topping">トッピング（加料）</label>
+                <select id="drink-topping"></select>
+              </div>
+            </div>
+            <div class="drink-result">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px">
+                <span style="font-size:0.74rem;font-weight:700;color:var(--jade)">現地でそのまま見せて注文OK</span>
+                <button type="button" class="btn btn-outline btn-sm" id="drink-speak-btn">🔊 台湾華語で聴く</button>
+              </div>
+              <div class="drink-order-main" id="drink-order-zh"></div>
+              <div class="drink-order-sub" id="drink-order-taigi"></div>
+            </div>
+          </div>
+
+          <div class="culture-tool-card">
+            <h3>台湾廟宇・擲筊（ポエ占い）ミニ体験</h3>
+            <p>台湾のお寺で神様に「Yes／No」を尋ねる伝統作法「擲筊（Poa̍h-pue）」。願い事を心に浮かべて2つの三日月木片を投げてみましょう。</p>
+            <div class="poe-stage">
+              <div class="poe-blocks" aria-live="polite">
+                <div class="poe-block" id="poe-left">丸（陰）</div>
+                <div class="poe-block is-flat" id="poe-right">平（陽）</div>
+              </div>
+              <div class="poe-result-title" id="poe-result-title">心の中で質問を思い浮かべてください</div>
+              <p class="poe-result-desc" id="poe-result-desc">表（平）と裏（丸）が1つずつ出ると「聖筊（Yes！）」の大吉サインです。</p>
+              <button type="button" class="btn btn-secondary btn-sm" id="poe-throw-btn">擲筊（ポエ）を投げる</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Interactive Taiwan Major Cities Map -->
+    <section class="section" id="cities">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">INTERACTIVE TAIWAN CITIES ATLAS</p>
+            <h2 class="section-title">北から南・東部まで巡る・台湾主要都市マップ（全9エリア）</h2>
+            <p class="section-desc">
+              地図上の都市マーカーやエリアボタンをクリックすると、台湾語の地名読み・アクセス・言葉の地域性・必見スポット・ご当地グルメを詳しく確認できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="city-region-bar" role="group" aria-label="台湾エリアで絞り込み"></div>
+
+        <div class="cities-layout">
+          <div class="taiwan-map-card">
+            <svg class="taiwan-map-svg" id="taiwan-map-svg" viewBox="0 0 360 520" role="img" aria-label="台湾の主要9都市インタラクティブ地図">
+              <defs>
+                <linearGradient id="islandGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="var(--jade)" stop-opacity="0.24" />
+                  <stop offset="100%" stop-color="var(--jade)" stop-opacity="0.11" />
+                </linearGradient>
+              </defs>
+
+              <!-- Sea labels -->
+              <text x="24" y="195" font-size="11" fill="var(--muted)" letter-spacing="0.15em">台灣海峽</text>
+              <text x="24" y="210" font-size="9.5" fill="var(--muted)" opacity="0.8">Taiwan Strait</text>
+              <text x="278" y="340" font-size="11" fill="var(--muted)" letter-spacing="0.15em">太平洋</text>
+              <text x="274" y="355" font-size="9.5" fill="var(--muted)" opacity="0.8">Pacific Ocean</text>
+
+              <!-- Penghu Islands -->
+              <g opacity="0.72">
+                <ellipse cx="52" cy="296" rx="8" ry="11" fill="url(#islandGrad)" stroke="var(--jade)" stroke-width="1.2" />
+                <circle cx="42" cy="312" r="4" fill="url(#islandGrad)" stroke="var(--jade)" stroke-width="1" />
+                <text x="52" y="330" text-anchor="middle" font-size="9.5" fill="var(--muted)">澎湖</text>
+              </g>
+
+              <!-- Taiwan Main Island Geographically Faithful Silhouette -->
+              <path
+                d="M 220 34
+                   L 240 42 L 258 56 L 254 74 L 252 94 L 256 118
+                   L 246 154 L 240 206 L 232 260 L 220 318 L 205 370
+                   L 192 422 L 184 466 L 173 488 L 161 482 L 154 456
+                   L 142 428 L 126 398 L 112 364 L 106 332 L 110 292
+                   L 118 250 L 128 212 L 138 176 L 154 136 L 168 102
+                   L 184 74 L 202 52 Z"
+                fill="url(#islandGrad)"
+                stroke="var(--jade)"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+
+              <!-- Central Mountain Range Spine (中央山脈) -->
+              <path
+                d="M 226 112 Q 204 190 192 274 Q 182 346 174 424"
+                fill="none"
+                stroke="var(--jade)"
+                stroke-opacity="0.35"
+                stroke-width="2"
+                stroke-dasharray="4 5"
+              />
+              <text x="198" y="148" font-size="9.5" fill="var(--jade)" opacity="0.72" transform="rotate(78 198 148)">中央山脈</text>
+
+              <!-- Green Island & Orchid Island -->
+              <circle cx="248" cy="396" r="4.5" fill="url(#islandGrad)" stroke="var(--jade)" stroke-width="1" />
+              <circle cx="254" cy="444" r="6" fill="url(#islandGrad)" stroke="var(--jade)" stroke-width="1" />
+              <text x="266" y="447" font-size="9" fill="var(--muted)">蘭嶼</text>
+
+              <!-- Taiwan High Speed Rail (高鐵 THSR) West Corridor -->
+              <polyline
+                points="214,70 174,108 152,186 146,286 118,348 136,408"
+                fill="none"
+                stroke="var(--gold)"
+                stroke-width="2.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-dasharray="5 3"
+                opacity="0.88"
+              />
+
+              <!-- Interactive City Markers (populated by labs.js) -->
+              <g id="map-markers-layer"></g>
+            </svg>
+
+            <div class="map-legend">
+              <span class="map-legend-item"><span class="legend-line"></span>台湾新幹線（高鐵）ルート</span>
+              <span class="map-legend-item">● 都市をクリックして詳細表示</span>
+            </div>
+
+            <div class="city-quick-pills" id="city-quick-pills"></div>
+          </div>
+
+          <article class="city-detail-card" id="city-detail-card" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Quiz & Glossary -->
+    <section class="section section-alt" id="quiz-glossary">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">QUIZ &amp; GLOSSARY</p>
+            <h2 class="section-title">実戦確認クイズ（全20問）＆ 台湾語・文化辞典（60語）</h2>
+            <p class="section-desc">
+              学んだ台湾語・声調変調・日本語由来語・台湾文化・主要都市の知識を4択クイズでチェック。疑問に思った言葉は60語の辞典ですぐに検索できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="クイズと辞典の切替">
+          <button type="button" class="tab-btn is-active" data-qg-tab="quiz" role="tab">実戦確認クイズ（20問）</button>
+          <button type="button" class="tab-btn" data-qg-tab="glossary" role="tab">台湾語・文化ミニ辞典（60語）</button>
+        </div>
+
+        <div id="panel-quiz">
+          <div class="filter-bar" id="quiz-cat-bar" role="group" aria-label="クイズ分野で絞り込み"></div>
+          <div class="quiz-shell" id="quiz-shell" aria-live="polite"></div>
+        </div>
+
+        <div id="panel-glossary" hidden>
+          <div class="glossary-controls">
+            <input
+              type="search"
+              class="search-input"
+              id="glossary-search"
+              placeholder="キーワードで検索（例：多謝、変調、魯肉飯、高鐵、打狗、パン…）"
+              aria-label="辞典を検索"
+            />
+          </div>
+          <div class="filter-bar" id="glossary-cat-bar" role="group" aria-label="辞典カテゴリで絞り込み"></div>
+          <div class="glossary-grid" id="glossary-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsor Banner 2: Compact Pre-Footer HisatorNotebook PR -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="44"
+              height="44"
+              alt="HisatorNotebook アイコン"
+              decoding="async"
+            />
+            <div>
+              <div class="sponsor-pr-row" style="margin-bottom:3px">
+                <span class="sponsor-pr-badge">PR · 広告</span>
+                <strong style="font-size:0.95rem">HisatorNotebook — マップ・ノート・PDF・動画・AI を1つに統合</strong>
+              </div>
+              <p style="margin:0;font-size:0.82rem;color:var(--ink-2)">
+                台湾語学習ノートや台湾旅行ルート作成に。Windows / Android・30言語対応・広告なし動画学習プレイヤー搭載。
+              </p>
+            </div>
+          </div>
+          <a
+            class="btn btn-secondary btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com を見る ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Site Footer with Live Visitor Counter Showcase -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="#top">
+            <img class="brand-mark" src="./favicon.svg" width="32" height="32" alt="" />
+            <span class="brand-text">
+              <span class="brand-title">台湾語・台湾文化アトラス</span>
+              <span class="brand-sub">Tâi-gí &amp; Taiwan Atlas</span>
+            </span>
+          </a>
+          <p>
+            日本人のために本格的な台湾語（臺語・Tâi-gí）の7声調・変調・文字・実用表現と、台湾華語との違い、夜市・茶藝・廟宇などの文化、主要9都市の魅力を体系的にまとめたオープン学習サイトです。
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-links-title">クイックリンク</h3>
+          <ul class="footer-links">
+            <li><a href="#curriculum">台湾語入門カリキュラム（全8章）</a></li>
+            <li><a href="#tone-lab">7声調・変調ラボ＆台湾華語比較</a></li>
+            <li><a href="#phrases">実用フレーズ集（42表現）＆単語カード</a></li>
+            <li><a href="#culture">台湾の文化＆ドリンク注文・ポエ占い</a></li>
+            <li><a href="#cities">台湾主要都市インタラクティブマップ</a></li>
+            <li><a href="#quiz-glossary">実戦クイズ20問・用語辞典60語</a></li>
+            <li>
+              <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">
+                HisatorNotebook (PR) ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/PG-Darksan/taiwanese-atlas" target="_blank" rel="noopener noreferrer">
+                GitHub リポジトリ ↗
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Live Visitor Counter Card -->
+        <div class="visitor-card" aria-label="サイト来客数カウンター">
+          <div class="visitor-card-head">
+            <span class="visitor-card-title">来客数カウンター</span>
+            <span class="vc-live-badge">
+              <span class="vc-dot" id="vc-status-dot"></span>
+              <span id="vc-status-note">集計中...</span>
+            </span>
+          </div>
+          <div class="visitor-stats">
+            <div class="visitor-stat-box">
+              <div class="visitor-stat-label">サイト累計来客数</div>
+              <div class="visitor-stat-num" id="footer-visitor-count">...</div>
+            </div>
+            <div class="visitor-stat-box">
+              <div class="visitor-stat-label">あなたの訪問回数</div>
+              <div class="visitor-stat-num" id="personal-visit-count">1</div>
+            </div>
+          </div>
+          <p class="visitor-note">
+            同一ブラウザからのアクセスは1日1回まで全体カウントに加算されます（リアルタイム公開カウンターAPI連携・オフライン時自動フォールバック対応）。
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 台湾語・台湾文化アトラス (Tâi-gí &amp; Taiwan Atlas) — Built with Vanilla HTML / CSS / JavaScript.</span>
+        <span>
+          Sponsored by
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop" id="search-modal" hidden role="dialog" aria-modal="true" aria-label="サイト内検索">
+    <div class="search-modal-card">
+      <div class="search-modal-head">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="search"
+          id="global-search-input"
+          class="search-modal-input"
+          placeholder="章・フレーズ・文化・都市・辞典を検索（例：多謝、台南、夜市、変調、パン）"
+          aria-label="検索キーワード"
+        />
+        <button type="button" class="btn-ghost-sm" id="close-search-btn">ESC</button>
+      </div>
+      <div class="search-modal-results" id="global-search-results"></div>
+    </div>
+  </div>
+</body>
+</html>
