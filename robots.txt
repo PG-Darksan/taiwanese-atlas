@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taiwanese-atlas.hisator-notebook.com/sitemap.xml
