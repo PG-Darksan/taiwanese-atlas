@@ -2,7 +2,7 @@
 
 日本人が本格的な**台湾語（臺語・Tâi-gí）**と**台湾の文化・主要都市**を体系的かつ楽しく学べる静的Web学習サイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/taiwanese-atlas/
+- **公開URL（GitHub Pages）**: https://taiwanese-atlas.hisator-notebook.com/
 - **スポンサー広告**: [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 主な収録コンテンツ
