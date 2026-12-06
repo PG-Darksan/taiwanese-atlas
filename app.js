@@ -523,7 +523,7 @@
           <div class="flashcard-box" id="flashcard-box" role="button" tabindex="0" aria-label="カードをめくる">
             <div class="fc-tag">台湾語でなんと言う？</div>
             <div class="fc-front-jp">${escapeHtml(card.jp)}</div>
-            <div class="fc-hint">${fcRevealed ? "もう一度クリックで閉じる" : "クリックまたは Space で答えを表示"}</div>
+            <div class="fc-hint">${fcRevealed ? "もう一度クリックで閉じる" : "クリックか Space で答えを表示"}</div>
             ${
               fcRevealed
                 ? `
@@ -540,7 +540,7 @@
             <button type="button" class="btn btn-outline btn-sm" id="fc-prev">← 前へ</button>
             <button type="button" class="btn btn-outline btn-sm" id="fc-sound">♪ 声調リズムを聴く</button>
             <button type="button" class="btn btn-sm ${isKnown ? "btn-secondary" : "btn-outline"}" id="fc-mark">
-              ${isKnown ? "✓ 覚えた！" : "覚えたにチェック"}
+              ${isKnown ? "✓ 覚えた" : "覚えたにチェック"}
             </button>
             <button type="button" class="btn btn-outline btn-sm" id="fc-shuffle">シャッフル</button>
             <button type="button" class="btn btn-primary btn-sm" id="fc-next">次へ →</button>
@@ -775,15 +775,15 @@
 
         if (aFlat !== bFlat) {
           poeTitle.textContent = "聖筊（Sìng-pue / シンプエ）— 神様から「Yes！」";
-          poeDesc.textContent = "表と裏が1枚ずつ出ました！願い事への承諾や、おみくじを引いてよいという吉兆のサインです。";
+          poeDesc.textContent = "表と裏が1枚ずつ。願い事への承諾、おみくじを引いてよいという吉兆のサイン";
           LABS.playSequence([2, 1]);
         } else if (aFlat && bFlat) {
           poeTitle.textContent = "笑筊（Tshiò-pue / チオープエ）— 神様が微笑んでいる";
-          poeDesc.textContent = "2枚とも平らな面。「まだ時期尚早」「質問をもう少し具体的にしてね」という優しいサイン。もう一度尋ねてみましょう。";
+          poeDesc.textContent = "2枚とも平らな面。「まだ時期尚早」「質問をもっと具体的に」というサイン。もう一度尋ねる";
           LABS.playSequence([2, 7]);
         } else {
           poeTitle.textContent = "陰筊（Im-pue / イムプエ）— 今は見送りの合図";
-          poeDesc.textContent = "2枚とも丸い面。「今はNo・少し慎重に」という意味。別のアプローチを考えてみるのが吉とされます。";
+          poeDesc.textContent = "2枚とも丸い面。「今はNo・少し慎重に」の意味。別のアプローチを考えるのが吉";
           LABS.playSequence([7, 3]);
         }
       });
@@ -1022,7 +1022,7 @@
             <div class="section-eyebrow">QUIZ RESULT</div>
             <h3 class="reader-title" style="margin-bottom:8px">結果発表：${score} / ${qList.length} 問正解（${pct}%）</h3>
             <p style="font-size:1.05rem;font-weight:700;color:var(--jade);margin:0 0 18px">称号：${rank}</p>
-            <button type="button" class="btn btn-primary" id="quiz-restart-btn">もう一度チャレンジする</button>
+            <button type="button" class="btn btn-primary" id="quiz-restart-btn">もう一度挑戦</button>
           </div>
         `;
         $("#quiz-restart-btn", quizShell).addEventListener("click", () => resetQuiz(activeQuizCat));
@@ -1113,7 +1113,7 @@
       });
 
       if (!filtered.length) {
-        glossGrid.innerHTML = `<p style="color:var(--muted);grid-column:1/-1">該当する用語が見つかりませんでした。</p>`;
+        glossGrid.innerHTML = `<p style="color:var(--muted);grid-column:1/-1">該当する用語なし</p>`;
         return;
       }
 
@@ -1239,7 +1239,7 @@
         : index.slice(0, 8);
 
       if (!hits.length) {
-        resultsEl.innerHTML = `<p style="padding:14px;color:var(--muted);margin:0">一致する項目がありません。</p>`;
+        resultsEl.innerHTML = `<p style="padding:14px;color:var(--muted);margin:0">一致する項目なし</p>`;
         return;
       }
 
@@ -1346,7 +1346,7 @@
       renderGlobalCount(
         fallbackNum,
         false,
-        isLocalHost ? "ローカル表示モード" : "オフライン時ローカル集計"
+        isLocalHost ? "ローカル表示モード" : "オフライン時はローカル集計"
       );
     }
 
